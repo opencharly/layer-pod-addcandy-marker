@@ -50,7 +50,7 @@ tokens inside the running container.
 - `charly.yml` — the `pod-addcandy-marker:` candy entity (the `write:` and
   `copy:` run steps plus the `file:` `check:` probes).
 - `copied.dat` — the bundled `copy:` source.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
